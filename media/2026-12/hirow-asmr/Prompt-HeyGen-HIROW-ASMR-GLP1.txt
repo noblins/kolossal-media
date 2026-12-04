@@ -1,0 +1,57 @@
+VIDÉO : « Que se passe-t-il dans votre corps sous GLP-1 ? » — HIROW · vulgarisation ASMR — format vertical 9:16, 30 secondes, pour Instagram Reels et TikTok.
+
+AVATAR : aucun. Pas de présentateur, pas de voix : uniquement les personnages-organes des images jointes.
+
+FICHIERS JOINTS (dans cet ordre, à utiliser comme images de référence et comme première image de chaque scène) :
+- 00-personnages-v1.png : planche des 3 personnages (cerveau, estomac, pancréas). C'est la référence de style et de design pour toute la vidéo.
+- 01-cerveau-agite.png : scène 1
+- 02-molecules-recepteurs.png : scène 2
+- 03-estomac-calme-v2.png : scène 3
+- 04-pancreas-insuline.png : scène 4
+- 05-cerveau-apaise.png : scène 5
+- 06-fin-hirow.png : scène 6 (image fixe de fin, à garder telle quelle)
+
+DIRECTION ARTISTIQUE : animation 3D cinématographique et immersive, réalisme anatomique et univers attendrissant. Les organes sont des personnages avec un visage enfantin, de grands yeux expressifs et des émotions naturelles. Textures organiques hyperréalistes, éclairage doux, plans macro, mouvements lents et fluides, transitions immersives (on « plonge » d'un organe à l'autre). Rendu esthétique, apaisant et satisfaisant, jamais anxiogène, jamais publicitaire.
+
+RÈGLES :
+- Garder exactement le design, les couleurs, les yeux et les textures des personnages de la planche 00 dans toutes les scènes. Ne pas en inventer d'autres.
+- Aucune voix, aucun dialogue, aucune musique. Son 100 % ASMR : bulles, pulsations douces, gargouillis légers, mouvements liquides, petits sons cristallins, synchronisés avec l'animation.
+- Aucun sang, aucune image choquante, aucun mouvement brusque, aucun effet caricatural.
+- Aucun nom de médicament, aucune marque, aucun chiffre.
+- Les textes à l'écran sont écrits exactement comme ci-dessous, en français, sans faute, courts et lisibles : police sans empattement arrondie et épaisse, blanc avec une ombre douce, centrés dans le cinquième supérieur de l'image (zone laissée calme sur les images). Un seul texte à la fois. Pas d'autre texte.
+
+LOGO : pas de logo pendant la vidéo. Le logo HIROW n'apparaît que sur l'image de fin (06-fin-hirow.png), déjà prête.
+
+CADRAGE ET TRANSITIONS : plans macro, lents mouvements de caméra (léger travelling avant, légère rotation). Transitions fluides et organiques entre les scènes (fondu lumineux ou plongée à travers les tissus), jamais de coupe sèche.
+
+SCÈNES :
+
+Scène 1 · 0 à 4 s · image 01-cerveau-agite.png
+Le petit cerveau est agité, submergé par des bulles de pensées alimentaires qui tournent autour de lui. Il tremble un peu, ses yeux vont d'une bulle à l'autre.
+Texte : « Que se passe-t-il dans votre corps sous GLP-1 ? »
+Son : petites bulles qui éclatent, frémissements.
+
+Scène 2 · 4 à 10 s · image 02-molecules-recepteurs.png
+Des molécules lumineuses arrivent et se posent une à une sur les récepteurs du cerveau ; à chaque contact, une onde de lumière douce se propage. Son visage s'apaise progressivement, ses paupières se baissent de soulagement.
+Texte : « Les signaux de satiété se renforcent. »
+Son : tintements cristallins à chaque contact, souffle doux.
+
+Scène 3 · 10 à 16 s · image 03-estomac-calme-v2.png
+Le petit estomac, serein, voit ses contractions ralentir peu à peu : de lentes ondulations à sa surface, le liquide doré bouge de plus en plus doucement.
+Texte : « La vidange de l'estomac peut ralentir. »
+Son : gargouillis doux qui ralentissent, mouvements liquides.
+
+Scène 4 · 16 à 22 s · image 04-pancreas-insuline.png
+Le petit pancréas, concentré et fier, libère un nuage de petites gouttes scintillantes (l'insuline) vers les sphères ambrées qui passent (le sucre dans le sang) ; au contact, les sphères s'adoucissent et brillent plus calmement.
+Texte : « La régulation de la glycémie s'améliore. »
+Son : pulsations douces, petits sons cristallins.
+
+Scène 5 · 22 à 28 s · image 05-cerveau-apaise.png
+Retour au cerveau, désormais apaisé et souriant, les yeux fermés. Les dernières bulles de pensées alimentaires se dissolvent en particules de lumière qui s'envolent.
+Texte : « Le bruit alimentaire peut diminuer. »
+Son : bulles qui s'évanouissent, souffle apaisé.
+
+Scène 6 · 28 à 30 s · image 06-fin-hirow.png
+Fondu lumineux vers l'image de fin, gardée fixe, avec un très léger zoom avant.
+Texte : aucun texte ajouté (le texte « Comprenez mieux votre corps. » est déjà sur l'image).
+Son : un dernier tintement doux.
