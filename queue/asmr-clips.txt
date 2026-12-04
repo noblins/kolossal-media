@@ -1,0 +1,5 @@
+media/2026-12/hirow-asmr/clips/c1.mp4 https://resource2.heygen.ai/videos/c1acca47d96444fd915c706c1a0f2447/c1acca47d96444fd915c706c1a0f2447/01a241b0-8480-7d90-a7d2-7b4c582e4a63.mp4
+media/2026-12/hirow-asmr/clips/c2.mp4 https://resource2.heygen.ai/videos/c1acca47d96444fd915c706c1a0f2447/c1acca47d96444fd915c706c1a0f2447/01a241b0-88ab-7a6e-9fc1-78bcf6971029.mp4
+media/2026-12/hirow-asmr/clips/c3.mp4 https://resource2.heygen.ai/videos/c1acca47d96444fd915c706c1a0f2447/c1acca47d96444fd915c706c1a0f2447/01a241b0-8c8f-77d1-bbb8-9b2937807388.mp4
+media/2026-12/hirow-asmr/clips/c4.mp4 https://resource2.heygen.ai/videos/c1acca47d96444fd915c706c1a0f2447/c1acca47d96444fd915c706c1a0f2447/01a241b0-9421-74a8-ae6c-40410b43947d.mp4
+media/2026-12/hirow-asmr/clips/c5.mp4 https://resource2.heygen.ai/videos/c1acca47d96444fd915c706c1a0f2447/c1acca47d96444fd915c706c1a0f2447/01a241b0-982d-7ea3-824c-363c8fa89fbd.mp4
