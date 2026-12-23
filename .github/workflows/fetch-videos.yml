@@ -29,6 +29,12 @@ jobs:
               case "$url" in https://*.heygen.ai/*|https://*.heygen.com/*) ;; *) echo "URL refusée pour $dest"; exit 1;; esac
               mkdir -p "$(dirname "$dest")"
               curl -fsSL --retry 3 --max-filesize 300000000 -o "$dest" "$url"
+              # GitHub refuse les fichiers de plus de 100 Mo : on recompresse les vidéos trop lourdes
+              if [ "$(stat -c %s "$dest")" -gt 95000000 ] && [ "${dest##*.}" = "mp4" ]; then
+                sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+                ffmpeg -loglevel error -y -i "$dest" -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p -c:a copy "${dest%.mp4}.tmp.mp4"
+                mv "${dest%.mp4}.tmp.mp4" "$dest"
+              fi
               echo "OK $dest ($(du -h "$dest" | cut -f1))"
             done < "$f"
             git rm -q "$f"
