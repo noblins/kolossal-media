@@ -25,8 +25,8 @@ jobs:
               [ -z "${dest:-}" ] && continue
               case "$dest" in \#*) continue;; esac
               case "$dest" in *..*) echo "Destination refusée : $dest"; exit 1;; esac
-              case "$dest" in media/*.mp4|media/*.png|media/*.jpg|media/*.webp) ;; *) echo "Destination refusée : $dest"; exit 1;; esac
-              case "$url" in https://*.heygen.ai/*|https://*.heygen.com/*) ;; *) echo "URL refusée pour $dest"; exit 1;; esac
+              case "$dest" in media/*.mp4|media/*.png|media/*.jpg|media/*.webp|media/*.mp3|media/*.srt|media/*.vtt) ;; *) echo "Destination refusée : $dest"; exit 1;; esac
+              case "$url" in https://*.heygen.ai/*|https://*.heygen.com/*|https://heygen-product.s3.amazonaws.com/*|https://heygen-product.s3-accelerate.amazonaws.com/*|https://heygen-product.s3.*.amazonaws.com/*) ;; *) echo "URL refusée pour $dest"; exit 1;; esac
               mkdir -p "$(dirname "$dest")"
               curl -fsSL --retry 3 --max-filesize 300000000 -o "$dest" "$url"
               # GitHub refuse les fichiers de plus de 100 Mo : on recompresse les vidéos trop lourdes
